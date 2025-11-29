@@ -1,0 +1,145 @@
+{
+  "persons": [
+    {
+      "person_id": "PER-JSON01",
+      "first_name": "John",
+      "last_name": "Doe",
+      "email": "john.doe@email.com",
+      "phone": "555-2001",
+      "date_of_birth": "1982-04-12",
+      "tax_id": "XXX-XX-1001"
+    },
+    {
+      "person_id": "PER-JSON02",
+      "first_name": "Jane",
+      "last_name": "Doe",
+      "email": "jane.doe@email.com",
+      "phone": "555-2002",
+      "date_of_birth": "1985-09-25",
+      "tax_id": "XXX-XX-1002"
+    },
+    {
+      "person_id": "PER-JSON03",
+      "first_name": "Robert",
+      "last_name": "Smith",
+      "email": "robert.smith@email.com",
+      "phone": "555-2003",
+      "date_of_birth": "1978-01-30",
+      "tax_id": "XXX-XX-1003"
+    }
+  ],
+  "properties": [
+    {
+      "property_id": "PROP-JSON1",
+      "address_line1": "123 Maple Street",
+      "address_line2": null,
+      "city": "Portland",
+      "state": "OR",
+      "zip_code": "97201",
+      "parcel_id": "PAR-JSON-001",
+      "property_type": "RESIDENTIAL",
+      "square_feet": 2400,
+      "year_built": 1998,
+      "assessed_value": 475000
+    },
+    {
+      "property_id": "PROP-JSON2",
+      "address_line1": "456 Cedar Avenue",
+      "address_line2": "Suite 200",
+      "city": "San Francisco",
+      "state": "CA",
+      "zip_code": "94102",
+      "parcel_id": "PAR-JSON-002",
+      "property_type": "COMMERCIAL",
+      "square_feet": 3500,
+      "year_built": 1985,
+      "assessed_value": 1350000
+    },
+    {
+      "property_id": "PROP-JSON3",
+      "address_line1": "789 Birch Lane",
+      "address_line2": null,
+      "city": "Denver",
+      "state": "CO",
+      "zip_code": "80202",
+      "parcel_id": "PAR-JSON-003",
+      "property_type": "RESIDENTIAL",
+      "square_feet": 3000,
+      "year_built": 2005,
+      "assessed_value": 625000
+    }
+  ],
+  "transactions": [
+    {
+      "transaction_id": "TXN-JSON01",
+      "transaction_type": "SALE",
+      "transaction_date": "2020-03-15T10:00:00Z",
+      "sale_price": 450000,
+      "recording_date": "2020-03-18T14:00:00Z",
+      "recording_number": "REC-JSON-001",
+      "notes": "Initial purchase",
+      "property_id": "PROP-JSON1",
+      "buyer_id": "PER-JSON01",
+      "seller_id": null
+    },
+    {
+      "transaction_id": "TXN-JSON02",
+      "transaction_type": "SALE",
+      "transaction_date": "2021-06-20T11:00:00Z",
+      "sale_price": 1300000,
+      "recording_date": "2021-06-22T15:00:00Z",
+      "recording_number": "REC-JSON-002",
+      "notes": "Commercial property purchase",
+      "property_id": "PROP-JSON2",
+      "buyer_id": "PER-JSON02",
+      "seller_id": null
+    },
+    {
+      "transaction_id": "TXN-JSON03",
+      "transaction_type": "SALE",
+      "transaction_date": "2022-11-10T09:00:00Z",
+      "sale_price": 600000,
+      "recording_date": "2022-11-12T13:00:00Z",
+      "recording_number": "REC-JSON-003",
+      "notes": "Residential purchase",
+      "property_id": "PROP-JSON3",
+      "buyer_id": "PER-JSON03",
+      "seller_id": null
+    }
+  ],
+  "documents": [
+    {
+      "document_id": "DOC-JSON01",
+      "document_type": "DEED",
+      "document_number": "DEED-JSON-001",
+      "filing_date": "2020-03-18T14:00:00Z",
+      "effective_date": "2020-03-15T10:00:00Z",
+      "expiration_date": null,
+      "file_path": "/documents/deeds/2020/DEED-JSON-001.pdf",
+      "hash": "abc123def456",
+      "notes": "Warranty Deed"
+    },
+    {
+      "document_id": "DOC-JSON02",
+      "document_type": "DEED",
+      "document_number": "DEED-JSON-002",
+      "filing_date": "2021-06-22T15:00:00Z",
+      "effective_date": "2021-06-20T11:00:00Z",
+      "expiration_date": null,
+      "file_path": "/documents/deeds/2021/DEED-JSON-002.pdf",
+      "hash": "def456ghi789",
+      "notes": "Commercial Deed"
+    },
+    {
+      "document_id": "DOC-JSON03",
+      "document_type": "MORTGAGE",
+      "document_number": "MORT-JSON-001",
+      "filing_date": "2020-03-19T10:00:00Z",
+      "effective_date": "2020-03-15T10:00:00Z",
+      "expiration_date": "2050-03-15T10:00:00Z",
+      "file_path": "/documents/mortgages/2020/MORT-JSON-001.pdf",
+      "hash": "ghi789jkl012",
+      "notes": "30-year mortgage"
+    }
+  ]
+}

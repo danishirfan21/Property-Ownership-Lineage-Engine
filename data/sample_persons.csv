@@ -1,0 +1,7 @@
+person_id,first_name,last_name,email,phone,date_of_birth,tax_id
+PER-SAMPLE01,Alice,Smith,alice.smith@email.com,555-1001,1980-05-15,XXX-XX-0001
+PER-SAMPLE02,Bob,Johnson,bob.johnson@email.com,555-1002,1975-08-22,XXX-XX-0002
+PER-SAMPLE03,Carol,Williams,carol.williams@email.com,555-1003,1990-03-10,XXX-XX-0003
+PER-SAMPLE04,David,Brown,david.brown@email.com,555-1004,1985-12-05,XXX-XX-0004
+PER-SAMPLE05,Eve,Davis,eve.davis@email.com,555-1005,1978-07-18,XXX-XX-0005
+PER-SAMPLE06,Frank,Miller,frank.miller@email.com,555-1006,1992-11-30,XXX-XX-0006
